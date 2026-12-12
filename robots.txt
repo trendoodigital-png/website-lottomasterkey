@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Disallow: /order/
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Google-Extended
+User-agent: Applebot
+Allow: /
+Disallow: /order/
+
+Sitemap: https://website-lottomasterkey.vercel.app/sitemap.xml

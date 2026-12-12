@@ -1,0 +1,49 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/order",
+      "destination": "https://trylottomasterkey.com/welcome/?aff_id=975&subid=websiteVCLA",
+      "permanent": false
+    },
+    {
+      "source": "/order/",
+      "destination": "https://trylottomasterkey.com/welcome/?aff_id=975&subid=websiteVCLA",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/order/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}

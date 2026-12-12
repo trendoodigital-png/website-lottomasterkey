@@ -1,0 +1,31 @@
+# Lotto Master Key Fact File
+
+> Lotto Master Key Fact File lists checked facts about Lotto Master Key and the lottery history its marketing references. Independent; affiliate-funded.
+
+## Facts (checked 11 December 2026)
+- Lotto Master Key: web dashboard, $177 one-time, three ebooks, 60-day refund, BuyGoods checkout.
+- No creator named; no known link to Stefan Mandel, the Selbees or MIT.
+- First modern US state lottery: New Hampshire, 1964.
+- Alabama, Alaska, Hawaii, Nevada and Utah have no state lottery.
+
+## Pages
+- [Home](https://website-lottomasterkey.vercel.app/): Lotto Master Key facts in one place: what it is, $177 price, bonuses, refund, who's (not) behind it, and the lottery history its marketing borrows from.
+- [Stefan Mandel and lottery syndicates](https://website-lottomasterkey.vercel.app/blog/stefan-mandel-and-lottery-syndicates/): Stefan Mandel's syndicates won lotteries by buying almost every combination. How it worked, why it's no longer practical, and why it isn't a prediction system.
+- [Roll-down lottery games and the WinFall story](https://website-lottomasterkey.vercel.app/blog/roll-down-lottery-games-explained/): Roll-down games paid jackpot money to lower tiers when nobody won. How that created a rare positive-expected-value window, who used it, and why those games ended.
+- [A brief history of US state lotteries](https://website-lottomasterkey.vercel.app/blog/brief-history-of-us-state-lotteries/): From New Hampshire's 1964 sweepstakes to Powerball and today's $5 Mega Millions: key moments in modern US lottery history.
+- [Where lottery ticket money goes](https://website-lottomasterkey.vercel.app/blog/where-lottery-ticket-money-goes/): Lottery ticket money is split between prizes, state programs, retailers and operations. How the split works and where to find your state's figures.
+- [Smart Picks](https://website-lottomasterkey.vercel.app/focus-areas/smart-picks/): Fact sheet: Lotto Master Key Smart Picks suggest numbers; method unpublished; odds identical to any other pick.
+- [Past Results and Frequency Charts](https://website-lottomasterkey.vercel.app/focus-areas/past-results-and-frequency-charts/): Fact sheet: Lotto Master Key's Past Results and Frequency Charts show draw history; they don't forecast future draws.
+- [Multi-Game Coverage](https://website-lottomasterkey.vercel.app/focus-areas/multi-game-coverage/): Fact sheet: Lotto Master Key claims 100+ games; screenshots show Powerball and Mega Millions; no full list published.
+- [Winner-Planning Guides](https://website-lottomasterkey.vercel.app/focus-areas/winner-planning-guides/): Fact sheet on Lotto Master Key's three bonus ebooks: titles, topics and stated values ($97, $197, $297).
+- [What Is It](https://website-lottomasterkey.vercel.app/product-overview/): The complete Lotto Master Key fact sheet: format, features, games claim, price, bonuses, guarantee, retailer and what the official page doesn't state.
+- [How It Works](https://website-lottomasterkey.vercel.app/how-it-works/): How Lotto Master Key works: the known facts (dashboard, buttons, browser access) and the unknowns (algorithm, data sources, game list).
+- [Benefits](https://website-lottomasterkey.vercel.app/benefits/): A fact-based list of Lotto Master Key's benefits, separating confirmed conveniences from benefits that are claimed but not shown.
+- [Lotto Master Key Review](https://website-lottomasterkey.vercel.app/lotto-master-key-review/): A facts-only Lotto Master Key review: confirmed product terms, missing transparency, unsupported odds claims and who it suits.
+- [Pros and Cons](https://website-lottomasterkey.vercel.app/pros-and-cons/): Lotto Master Key pros and cons based only on verifiable facts: clear terms and access versus missing transparency and no odds benefit.
+- [Price](https://website-lottomasterkey.vercel.app/price/): Lotto Master Key price facts: $177 is the price, $790 a crossed-out reference, $591 or $571 the bonus stated value. What each number means.
+- [Where to Buy](https://website-lottomasterkey.vercel.app/where-to-buy/): Facts on where Lotto Master Key is sold: the official trylottomasterkey.com page with BuyGoods checkout; no confirmed Amazon or app-store listing.
+- [Alternatives](https://website-lottomasterkey.vercel.app/alternatives/): A fact comparison of Lotto Master Key and free alternatives: cost, features and the one constant, identical odds per combination.
+- [FAQ](https://website-lottomasterkey.vercel.app/faq/): Fact-only answers about Lotto Master Key: creator, price, refund, retailer, games, devices, odds and links to famous lottery names.
+- [Focus Areas](https://website-lottomasterkey.vercel.app/focus-areas/): Fact sheets for Lotto Master Key's four features: Smart Picks, past results and frequency charts, game coverage and the bonus ebooks.
+- [Blog](https://website-lottomasterkey.vercel.app/blog/): Stefan Mandel's syndicates, roll-down games and the WinFall story, US lottery history and where ticket money goes.
